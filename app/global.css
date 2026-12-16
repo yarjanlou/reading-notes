@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+@source '../node_modules/fumadocs-ui/dist/**/*.js';
+
+@theme {
+  --color-fd-background: #faf9f5;
+  --color-fd-foreground: #202a27;
+  --color-fd-muted-foreground: #57625d;
+  --color-fd-primary: #176450;
+  --color-fd-ring: #176450;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+.dark {
+  --color-fd-background: #151917;
+  --color-fd-foreground: #edf0ea;
+  --color-fd-muted-foreground: #b0bcb6;
+  --color-fd-primary: #88d9bb;
+  --color-fd-ring: #88d9bb;
+}
+
+#nd-page {
+  overflow-wrap: anywhere;
+}
+
+#nd-page h1 {
+  font: normal clamp(2.1rem, 4vw, 2.85rem)/1.14 var(--font-serif);
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.prose :where(p, li) {
+  line-height: 1.8;
+}
+
+.prose > h2:not(:first-child) {
+  margin-top: 2em;
+  border-top: 1px solid var(--color-fd-border);
+  padding-top: 1em;
+}
+
+.book-overview {
+  container-type: inline-size;
+}
+
+.book-overview td:first-child {
+  font-weight: 600;
+}
+
+@container (width < 36rem) {
+  .book-overview thead {
+    @apply sr-only;
+  }
+
+  .book-overview td {
+    display: block;
+    padding-block: 0.3rem;
+    border: 0;
+  }
+
+  .book-overview td:first-child {
+    border-top: 1px solid var(--color-fd-border);
+    padding-top: 1rem;
+  }
+
+  .book-overview td:last-child {
+    padding-bottom: 1rem;
+    color: var(--color-fd-muted-foreground);
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-fd-ring);
+  outline-offset: 3px;
+}
