@@ -52,6 +52,10 @@ The build checks relative Markdown links and validates frontmatter. Run the test
 
 ## GitHub Pages
 
+Each push to `main` starts the [Pages workflow](./.github/workflows/pages.yml). It builds and tests the site, then publishes `out/` only if both steps pass. To redeploy without a new push, open **Actions → Publish to GitHub Pages → Run workflow** and select `main`.
+
+**The site is public.** Review drafts and personal reflections before pushing. All notes in `content/` appear in the site and search index. Keep books and source scans outside the repository.
+
 Build and test the static site locally without publishing it. The subshell keeps the Pages path out of later builds.
 
 ```sh
@@ -61,8 +65,4 @@ Build and test the static site locally without publishing it. The subshell keeps
 )
 ```
 
-The export goes into `out/`. Run a regular `npm run build` before using `npm start` again.
-
-**The published site is public.** All notes in `content/`, including drafts and personal reflections, appear in the site and search index. Review them before publishing. Keep books and source scans outside the repository.
-
-To publish from a private personal repository, check [GitHub Pages plan requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Once the [workflow](./.github/workflows/pages.yml) is on `main`, select **GitHub Actions** as the source in **Settings → Pages**. In **Actions → Publish to GitHub Pages**, choose **Run workflow** on `main`. Each release is manual. The workflow tests the build and uploads only `out/`.
+Run a regular `npm run build` before using `npm start` again. For initial setup, select **GitHub Actions** as the source in **Settings → Pages**.
