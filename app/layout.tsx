@@ -15,7 +15,9 @@ export default function Layout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="flex min-h-screen flex-col antialiased">
-        <RootProvider>
+        <RootProvider
+          search={{ options: { type: 'static', api: `${process.env.PAGES_BASE_PATH ?? ''}/api/search.json` } }}
+        >
           <DocsLayout
             tree={source.pageTree}
             sidebar={{ defaultOpenLevel: 2 }}

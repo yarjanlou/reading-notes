@@ -19,7 +19,7 @@ The site counts chapter summaries, including drafts. Only the reader can say whi
 | `content/books/<book>/index.md` | Book summary, chapter list and source details. |
 | `content/books/<book>/NN-short-title.md` | Chapter recap, key ideas and any personal reflections. |
 | [source.config.ts](./source.config.ts) and [lib/source.ts](./lib/source.ts) | Validate the YAML metadata and load the Markdown collection. |
-| [app/](./app/) | Render the bookshelf at `/`, book and chapter pages under `/books/`, and search at `/api/search`. |
+| [app/](./app/) | Render the bookshelf and notes. Search runs in the browser using the index at `/api/search.json`. |
 | [scripts/](./scripts/) and [tests/](./tests/) | Check content links and exercise the built site’s navigation and search. |
 
 ## Working with an AI agent
@@ -39,7 +39,7 @@ npm run dev
 
 Open [the bookshelf](http://localhost:3000). To run alongside another knowledge base, use `npm run dev -- --port 3001`.
 
-## Build and deploy
+## Run a production build locally
 
 ```sh
 npm run typecheck
@@ -48,6 +48,21 @@ npm test
 npm start
 ```
 
-The build checks relative Markdown links and validates frontmatter. Run the tests after a production build. To deploy, use a Next.js host with the repository root as the project directory, `npm ci` to install and `npm run build` to build. A Node host runs `npm start`. The built-in search endpoint at `/api/search` needs a server.
+The build checks relative Markdown links and validates frontmatter. Run the tests after the build.
 
-**Keep the deployment private.** Require authentication for the site, search endpoint and preview deployments before publishing personal reflections. Drafts are visible and searchable. Keep books and source scans outside the repository.
+## GitHub Pages
+
+Build and test the static site locally without publishing it. The subshell keeps the Pages path out of later builds.
+
+```sh
+(
+  export PAGES_BASE_PATH=/reading-notes
+  npm run build && npm test
+)
+```
+
+The export goes into `out/`. Run a regular `npm run build` before using `npm start` again.
+
+**The published site is public.** All notes in `content/`, including drafts and personal reflections, appear in the site and search index. Review them before publishing. Keep books and source scans outside the repository.
+
+To publish from a private personal repository, check [GitHub Pages plan requirements](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). Once the [workflow](./.github/workflows/pages.yml) is on `main`, select **GitHub Actions** as the source in **Settings → Pages**. In **Actions → Publish to GitHub Pages**, choose **Run workflow** on `main`. Each release is manual. The workflow tests the build and uploads only `out/`.
