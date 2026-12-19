@@ -6,6 +6,14 @@ chapters: 10
 description: A seven-step approach to making decisions, from framing the question to explaining what to do next.
 ---
 
+## Book summary
+
+Conn and McLean argue that a hard decision gets easier when you can see and test the reasoning behind it. Define success, break the problem into smaller questions and ask **which answers could change your choice**. Even a factor you care about can drop out if it’s the same across all your options.
+
+Make a first recommendation with what you know today. Test the assumptions behind it, starting with rough estimates. As you learn, revise your answer and explain what you would do next and why.
+
+*Draft based on Chapter 1 (pp. 1–30).*
+
 ## Find a chapter
 
 Choose the question closest to the decision you’re facing.

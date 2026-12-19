@@ -1,6 +1,6 @@
 # Working on Reading Notes
 
-This is a personal collection of chapter summaries. Help the reader recall an idea months later, see how the author arrived at it and decide where to use it. Keep each note understandable on its own.
+This is a collection of short book and chapter summaries for quick review. Make each summary understandable on its own.
 
 ## Start here
 
@@ -10,12 +10,13 @@ This is a personal collection of chapter summaries. Help the reader recall an id
 
 ## Add a book
 
-Create `content/books/<book>/index.md`. Use a lowercase, hyphenated title for the folder, such as `bulletproof-problem-solving`. Follow the [existing book index](./content/books/bulletproof-problem-solving/index.md).
+Copy the [book template](./templates/book.md) to `content/books/<book>/index.md`. Use a lowercase, hyphenated title for the folder, as in the [existing book index](./content/books/bulletproof-problem-solving/index.md).
 
 - Set `type: book`, `title`, `description`, `authors` (a list) and `chapters` (the total number in this edition).
-- In the index body, record the edition or ISBN when available so later agents can check page references against the same copy.
+- Start with `## Book summary`. In one or two short paragraphs, connect the main ideas and explain when they help. A reader should get the point without opening a chapter.
+- Summarize only the material covered so far. Label partial summaries as drafts and name the source chapters. Remove the coverage line once the summary covers the whole book. Keep the reader’s own conclusions separate.
 - List the chapters in order with a question each helps answer. Mark chapters without summaries as “No notes yet” and leave them unlinked. Add the book to the root [README](./README.md).
-- When the reader finishes the book, add an overall summary and a practical cheat sheet to its index. Keep their conclusions separate.
+- Record the edition or ISBN when available so later agents can check page references against the same copy.
 
 ## Add or revise a chapter
 
@@ -29,10 +30,12 @@ Use [the chapter template](./templates/chapter.md) and [Chapter 1](./content/boo
 | `pages`, `pdf_pages` | Optional printed pages and PDF viewer positions. Quote each known range like `"31-48"`. Omit unknown fields. |
 | `status` | Start with `draft`. Use `reviewed` only after the reader confirms the summary. Neither value records reading progress. |
 
-- Open with **In 30 seconds**. Explain the main ideas in plain language, show the reasoning through an example and cite printed pages when known. Paraphrase the authors’ claims.
-- Distinguish the book’s examples from added applications. Label AI-generated examples. Reserve **My thoughts** for the reader’s own words and preserve them when revising. Omit unused sections and template prompts.
-- Keep the heading `## Review questions` so the site can link to it. Write specific questions the summary answers. Link back to `./index.md` and add related notes only when relevant.
-- Update the matching row in the book index with a relative link such as `[Review Chapter 2](./02-define-the-problem.md)` once that file exists. Use ordinary Markdown with relative `.md` links and no JSX.
+- Aim for a one-minute read. Open with **In 30 seconds** and explain the central idea and why it matters in two or three sentences.
+- Under **Key ideas**, paraphrase only the essential points in short bullets or numbered steps. Cite printed pages when known. Skip examples, applications and common mistakes unless requested. Label any AI-generated examples.
+- Keep quizzes in the conversation. End the chapter with a link back to `./index.md`.
+- Preserve the reader’s own words under **My thoughts** when present. Omit empty sections and template prompts.
+- With each new chapter, update the book summary and its coverage. Keep the overview to one or two paragraphs as the book grows.
+- Replace “No notes yet” in the matching index row with a link to the chapter. Use ordinary Markdown with relative `.md` links and no JSX.
 
 ## Help the reader review
 

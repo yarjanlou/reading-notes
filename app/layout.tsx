@@ -7,7 +7,7 @@ import { source } from '@/lib/source';
 
 export const metadata = {
   title: { default: 'Reading Notes', template: '%s · Reading Notes' },
-  description: 'Chapter summaries, worked examples and questions for review.',
+  description: 'Short book and chapter summaries for quick review.',
   robots: { index: false, follow: false },
 };
 

@@ -1,6 +1,6 @@
 # Reading Notes
 
-I keep one summary per chapter so I can recall an idea, find the reasoning behind it and apply it to a new problem. Each note starts with a short recap, explains the reasoning through examples and ends with questions to try from memory.
+Open a book for a short overview of its main argument. Open a chapter for a 30-second recap and the key ideas.
 
 The plain Markdown files in [content/books](./content/books/) are the source of truth. Read them directly in GitHub or a text editor, or use the Next.js and Fumadocs site for navigation and full-text search.
 
@@ -8,23 +8,23 @@ The plain Markdown files in [content/books](./content/books/) are the source of 
 
 - [Bulletproof Problem Solving](./content/books/bulletproof-problem-solving/index.md) by Charles Conn and Robert McLean · [Review Chapter 1](./content/books/bulletproof-problem-solving/01-problem-solving-approach.md)
 
-The site counts available summaries, including drafts. Only the reader can say which chapters they have finished.
+The site counts chapter summaries, including drafts. Only the reader can say which chapters they have finished.
 
 ## How the repository fits together
 
 | Path | Purpose |
 | --- | --- |
 | [AGENTS.md](./AGENTS.md) | Instructions for adding books, maintaining notes and helping the reader review. |
-| [templates/chapter.md](./templates/chapter.md) | Starting point for a new summary. |
-| `content/books/<book>/index.md` | Book details, chapter list and a question that each chapter helps answer. |
-| `content/books/<book>/NN-short-title.md` | One chapter’s summary, examples, personal reflections and review questions. |
+| [templates/book.md](./templates/book.md) and [templates/chapter.md](./templates/chapter.md) | Copy these to start a book or chapter. |
+| `content/books/<book>/index.md` | Book summary, chapter list and source details. |
+| `content/books/<book>/NN-short-title.md` | Chapter recap, key ideas and any personal reflections. |
 | [source.config.ts](./source.config.ts) and [lib/source.ts](./lib/source.ts) | Validate the YAML metadata and load the Markdown collection. |
 | [app/](./app/) | Render the bookshelf at `/`, book and chapter pages under `/books/`, and search at `/api/search`. |
 | [scripts/](./scripts/) and [tests/](./tests/) | Check content links and exercise the built site’s navigation and search. |
 
 ## Working with an AI agent
 
-Start with the [agent guide](./AGENTS.md). For a new book, add its index and link it on this bookshelf. For a chapter, add or revise the summary and link it from that book’s index. The site picks up both changes automatically.
+Start with the [agent guide](./AGENTS.md). For a new book, write the summary at the top of its index and link the book on this shelf. If you have only part of the book, label the summary as a draft and say what it covers. As you add chapters, link them from the index and update the overview.
 
 For example, after sharing a chapter or highlights, ask “Draft Chapter 2 of *Bulletproof Problem Solving* and keep my comments under **My thoughts**.” To practice later, ask “Quiz me on Chapter 1, one question at a time.”
 

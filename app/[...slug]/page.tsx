@@ -26,11 +26,6 @@ export default async function Page({ params }: Props) {
         <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-fd-muted-foreground">
           {data.pages && <span>Print pp. {data.pages}</span>}
           {data.pdf_pages && <span>PDF pp. {data.pdf_pages}</span>}
-          {data.toc.some((item) => item.url === '#review-questions') && (
-            <a className="font-medium text-fd-primary underline underline-offset-4" href="#review-questions">
-              Review questions
-            </a>
-          )}
           <span className="basis-full">{data.tags.join(' · ')}</span>
         </div>
       )}

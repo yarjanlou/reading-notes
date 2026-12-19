@@ -38,7 +38,8 @@ test('a reader can open a chapter from the shelf, its book and search', async (t
   assert.ok(!overview.includes('.md"'));
   const note = await article(chapter);
   assert.ok(note.includes(`href="${book}"`));
-  assert.ok(note.includes('id="review-questions"'));
+  assert.ok(note.includes('id="key-ideas"'));
+  assert.doesNotMatch(note, /review-questions/);
 
   const search = JSON.parse(await request('/api/search?query=one-day%20answer'));
   assert.ok(search.some((result) => result.url.split('#')[0] === chapter));
