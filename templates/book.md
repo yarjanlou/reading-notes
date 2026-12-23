@@ -17,7 +17,3 @@ In one or two short paragraphs, connect the main ideas from the chapters covered
 | Chapter | When to revisit it | Notes |
 | --- | --- | --- |
 | 01 · Chapter title | What question does this chapter answer? | No notes yet |
-
-## Source copy
-
-Record the edition or ISBN and any known difference between printed and PDF page numbers.

@@ -16,7 +16,7 @@ The site counts chapter summaries, including drafts. Only the reader can say whi
 | --- | --- |
 | [AGENTS.md](./AGENTS.md) | Instructions for adding books, maintaining notes and helping the reader review. |
 | [templates/book.md](./templates/book.md) and [templates/chapter.md](./templates/chapter.md) | Copy these to start a book or chapter. |
-| `content/books/<book>/index.md` | Book summary, chapter list and source details. |
+| `content/books/<book>/index.md` | Book summary and chapter list. |
 | `content/books/<book>/NN-short-title.md` | Chapter recap, key ideas and any personal reflections. |
 | [source.config.ts](./source.config.ts) and [lib/source.ts](./lib/source.ts) | Validate the YAML metadata and load the Markdown collection. |
 | [app/](./app/) | Render the bookshelf and notes. Search runs in the browser using the index at `/api/search.json`. |

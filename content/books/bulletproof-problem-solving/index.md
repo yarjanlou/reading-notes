@@ -30,7 +30,3 @@ Choose the question closest to the decision you’re facing.
 | 08 · Problem Solving with Long Time Frames and High Uncertainty | How should I decide when the future is hard to predict? | No notes yet |
 | 09 · Wicked Problems | Where do I start when people disagree about the problem itself? | No notes yet |
 | 10 · Becoming a Great Problem Solver | How can I keep improving my practice? | No notes yet |
-
-## Source copy
-
-Page references follow the John Wiley & Sons ePDF (ISBN 9781119553045). Printed page 1 is PDF page 31. The blank worksheets start on printed page 259 (PDF page 289).
