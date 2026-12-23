@@ -16,7 +16,6 @@ Copy the [book template](./templates/book.md) to `content/books/<book>/index.md`
 - Start with `## Book summary`. In one or two short paragraphs, connect the main ideas and explain when they help. A reader should get the point without opening a chapter.
 - Summarize only the material covered so far. Label partial summaries as drafts and name the source chapters. Remove the coverage line once the summary covers the whole book. Keep the reader’s own conclusions separate.
 - List the chapters in order with a question each helps answer. Mark chapters without summaries as “No notes yet” and leave them unlinked. Add the book to the root [README](./README.md).
-- Record the edition or ISBN when available so later agents can check page references against the same copy.
 
 ## Add or revise a chapter
 
